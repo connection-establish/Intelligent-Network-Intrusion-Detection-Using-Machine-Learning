@@ -1,0 +1,9 @@
+{
+    "model": "Optimized Random Forest",
+    "classification_threshold": 0.6,
+    "positive_class": "Bot",
+    "negative_class": "BENIGN",
+    "selection_metric": "F2-score",
+    "validation_split": 0.25,
+    "random_state": 42
+}

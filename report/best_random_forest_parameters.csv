@@ -1,0 +1,2 @@
+Best_CV_Average_Precision,Optimization_Time_Seconds,n_estimators,min_samples_split,min_samples_leaf,max_features,max_depth,class_weight
+0.9940801959746084,178.70512104034424,200,2,1,sqrt,30,balanced
